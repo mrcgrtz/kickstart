@@ -35,10 +35,15 @@ updates:
                   - 'postcss'
                   - 'postcss-*'
                   - '@csstools/*'
+          # 'stylelint-*' stopped matching in the 2026-09-30 run, so each member is also listed literally.
           stylelint:
               patterns:
                   - 'stylelint'
                   - 'stylelint-*'
+                  - 'stylelint-config-standard'
+                  - 'stylelint-formatter-pretty'
+                  - 'stylelint-prettier'
+                  - 'stylelint-use-logical'
           # Everything else, majors excluded so auto-merge keeps working.
           js-production:
               dependency-type: 'production'
