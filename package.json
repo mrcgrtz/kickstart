@@ -47,7 +47,7 @@
 		"postcss-preset-env": "^11.6.3",
 		"postcss-svgo": "^9.1.0",
 		"prettier": "^3.10.1",
-		"stylelint": "^17.16.0",
+		"stylelint": "^18.0.0",
 		"stylelint-config-standard": "^40.0.0",
 		"stylelint-formatter-pretty": "^4.0.1",
 		"stylelint-prettier": "^5.1.0",
