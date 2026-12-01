@@ -40,7 +40,7 @@
 		"gulp-sourcemaps": "^3.0.0",
 		"husky": "^9.1.7",
 		"lint-staged": "^17.6.0",
-		"postcss": "^8.5.32",
+		"postcss": "^8.5.33",
 		"postcss-assets": "^6.0.0",
 		"postcss-custom-properties": "^15.0.4",
 		"postcss-flexbugs-fixes": "^5.0.2",
