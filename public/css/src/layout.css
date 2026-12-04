@@ -8,7 +8,7 @@
 
 /* root elements */
 html {
-	overflow-y: scroll; /* provides scrollbars to avoid jumping centered layouts */
+	overflow-block: scroll; /* provides scrollbars to avoid jumping centered layouts */
 	color: var(--color-gray);
 	background-color: var(--color-white);
 }

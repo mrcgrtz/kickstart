@@ -43,7 +43,6 @@ updates:
                   - 'stylelint-config-standard'
                   - 'stylelint-formatter-pretty'
                   - 'stylelint-prettier'
-                  - 'stylelint-use-logical'
           # Everything else, majors excluded so auto-merge keeps working.
           js-production:
               dependency-type: 'production'
