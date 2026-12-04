@@ -4,7 +4,6 @@
  */
 const config = {
 	extends: ['stylelint-config-standard', 'stylelint-prettier/recommended'],
-	plugins: ['stylelint-use-logical'],
 	languageOptions: {
 		syntax: {
 			properties: {
@@ -19,9 +18,11 @@ const config = {
 	},
 	rules: {
 		'color-named': 'never',
-		'csstools/use-logical': ['always', {except: ['float']}],
 		'function-url-quotes': ['always', {except: ['empty']}],
 		'no-descending-specificity': null,
+		'property-layout-mappings': 'flow-relative',
+		'unit-layout-mappings': 'flow-relative',
+		'value-keyword-layout-mappings': 'flow-relative',
 	},
 };
 
