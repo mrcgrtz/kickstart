@@ -1,14 +1,15 @@
+@charset "utf-8";
+
 /**
  * Tables
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
 
-@charset "utf-8";
-
 /* table defaults */
 table {
-	margin: 0 0 1em;
+	margin-block: 0 1em;
+	margin-inline: 0;
 	inline-size: 100%;
 	border-collapse: collapse;
 	border-spacing: 0;

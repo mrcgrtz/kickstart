@@ -1,10 +1,10 @@
+@charset "utf-8";
+
 /**
  * Abbreviations
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
-
-@charset "utf-8";
 
 abbr[title] {
 	text-decoration: none;

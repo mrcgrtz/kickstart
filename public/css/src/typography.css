@@ -1,10 +1,10 @@
+@charset "utf-8";
+
 /**
  * Typography
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
-
-@charset "utf-8";
 
 /* typographic defaults */
 html {
@@ -16,7 +16,8 @@ html {
 /* paragraphs and addresses */
 p,
 address {
-	margin: 0 0 1em;
+	margin-block: 0 1em;
+	margin-inline: 0;
 }
 
 /* sub and sup */
