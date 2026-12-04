@@ -1,15 +1,17 @@
+@charset "utf-8";
+
 /**
  * Lists
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
 
-@charset "utf-8";
-
 /* unordered lists */
 ul {
-	margin: 0 0 1em;
-	padding: 0 0 0 2.5em;
+	margin-block: 0 1em;
+	margin-inline: 0;
+	padding-block: 0;
+	padding-inline: 2.5em 0;
 	list-style: disc;
 }
 
@@ -20,8 +22,10 @@ ul li {
 
 /* ordered lists */
 ol {
-	margin: 0 0 1em;
-	padding: 0 0 0 2.5em;
+	margin-block: 0 1em;
+	margin-inline: 0;
+	padding-block: 0;
+	padding-inline: 2.5em 0;
 	list-style: decimal;
 }
 
@@ -32,7 +36,8 @@ ol li {
 
 /* definition lists */
 dl {
-	margin: 0 0 1em;
+	margin-block: 0 1em;
+	margin-inline: 0;
 }
 
 dl::before,
@@ -52,5 +57,6 @@ dt {
 }
 
 dd {
-	margin: 0 0 0 13em;
+	margin-block: 0;
+	margin-inline: 13em 0;
 }

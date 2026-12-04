@@ -1,14 +1,16 @@
+@charset "utf-8";
+
 /**
  * Quotes
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
 
-@charset "utf-8";
-
 blockquote {
-	margin: 0 0 1em;
-	padding: 1em 2em;
+	margin-block: 0 1em;
+	margin-inline: 0;
+	padding-block: 1em;
+	padding-inline: 2em;
 	border-inline-start: 2px solid color-mod(var(--color-white) lightness(-25%));
 	font-style: italic;
 }

@@ -1,10 +1,10 @@
+@charset "utf-8";
+
 /**
  * Layout
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
-
-@charset "utf-8";
 
 /* root elements */
 html {
@@ -15,7 +15,8 @@ html {
 
 body {
 	position: relative;
-	margin: 0 auto;
+	margin-block: 0;
+	margin-inline: auto;
 	inline-size: 60em;
 	max-inline-size: 90%; /* respond on smaller screens */
 	color: var(--color-gray);

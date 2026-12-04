@@ -1,16 +1,17 @@
+@charset "utf-8";
+
 /**
  * Buttons
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
 
-@charset "utf-8";
-
 button {
 	position: relative;
 	display: inline-block;
 	margin: 0; /* address margins set differently in Firefox 4+, Safari, and Chrome */
-	padding: 0.25em 2em;
+	padding-block: 0.25em;
+	padding-inline: 2em;
 	border: 2px solid var(--color-magenta);
 	border-radius: 100px;
 	overflow: visible; /* address `overflow` set to `hidden` in IE 8/9/10/11 */

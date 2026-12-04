@@ -1,10 +1,10 @@
+@charset "utf-8";
+
 /**
  * Selections
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
-
-@charset "utf-8";
 
 ::selection {
 	color: var(--color-white);

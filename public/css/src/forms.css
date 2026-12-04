@@ -1,10 +1,10 @@
+@charset "utf-8";
+
 /**
  * Forms
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
-
-@charset "utf-8";
 
 /* fieldset and legends */
 legend {
@@ -114,7 +114,8 @@ optgroup {
 /* indented fields */
 .indented {
 	position: relative;
-	padding: 0 0 0 20px;
+	padding-block: 0;
+	padding-inline: 20px 0;
 }
 
 .indented input[type='checkbox'],

@@ -1,14 +1,15 @@
+@charset "utf-8";
+
 /**
  * Code
  * @project Kickstart
  * @author  Marc Görtz <https://marcgoertz.de/>
  */
 
-@charset "utf-8";
-
 /* inline code */
 code {
-	padding: 2px 3px;
+	padding-block: 2px;
+	padding-inline: 3px;
 	border-radius: 3px;
 	font-family: var(--font-stack-monospace);
 	font-size: 1em;
@@ -19,8 +20,10 @@ code {
 
 /* block code */
 pre {
-	margin: 2em 0;
-	padding: 1em 2em;
+	margin-block: 2em;
+	margin-inline: 0;
+	padding-block: 1em;
+	padding-inline: 2em;
 	border-radius: 3px;
 	max-block-size: 20em;
 	overflow: auto; /* contain overflow in all browsers */
