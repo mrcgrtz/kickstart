@@ -46,7 +46,7 @@ dl::after {
 }
 
 dt {
-	float: left;
+	float: inline-start;
 	inline-size: 12em;
 	font-weight: bold;
 }

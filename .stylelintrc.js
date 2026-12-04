@@ -22,10 +22,7 @@ const config = {
 		'no-descending-specificity': null,
 		'property-layout-mappings': 'flow-relative',
 		'unit-layout-mappings': 'flow-relative',
-		'value-keyword-layout-mappings': [
-			'flow-relative',
-			{ignoreProperties: ['float']},
-		],
+		'value-keyword-layout-mappings': 'flow-relative',
 	},
 };
 
