@@ -9,6 +9,7 @@ import postcssPresetEnv from 'postcss-preset-env';
 import postcssFlexbugsFixes from 'postcss-flexbugs-fixes';
 import postcssSvgo from 'postcss-svgo';
 import cssnano from 'cssnano';
+import cssnanoPresetAdvanced from 'cssnano/presets/advanced';
 
 // Get file with cache buster to become immutable
 const immutable = (realFilePath, resolvedFilePath) => {
@@ -59,7 +60,8 @@ const config = {
 		// Since 9.9, cssnano's presets no longer minify inline SVG themselves.
 		postcssSvgo(),
 		cssnano({
-			preset: ['advanced', {reduceIdents: false}],
+			preset: cssnanoPresetAdvanced,
+			disable: ['reduceIdents'],
 		}),
 	],
 };
