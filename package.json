@@ -50,7 +50,7 @@
 		"stylelint-config-standard": "^41.1.0",
 		"stylelint-formatter-pretty": "^5.0.0",
 		"stylelint-prettier": "^5.1.0",
-		"typescript": "^6.0.3",
+		"typescript": "^7.1.2",
 		"xo": "^5.0.1"
 	}
 }
